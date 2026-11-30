@@ -33,3 +33,7 @@ data/externos/
 data/imagery/arequipa_bloques/
 data/training/ramp_dataset/
 data/training/ramp_runs/
+
+# Delimitador de cauces: resultados y caché regenerables
+delimitador_cauces/resultados/
+delimitador_cauces/red/cache/
