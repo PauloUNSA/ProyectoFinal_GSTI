@@ -17,6 +17,7 @@ delimitador_cauces/
 ├── red/cauces_arequipa.geojson   cauces del DEM de 30 m de Arequipa (punto de partida)
 ├── motor/               código (lectura, afinado, exportación)
 ├── pruebas/             prueba automática con una imagen sintética
+├── ejemplos/            vistas de resultado en 9 zonas de Arequipa (JPG)
 └── resultados/          se crea al usarlo: una carpeta por imagen (no se sube a git)
 ```
 
@@ -79,6 +80,28 @@ Chachani, Sachaca, Socabaya…). En otra zona hay que indicar por dónde buscar 
 | `resumen.json` | corrientes, longitudes, % confirmado, ancho por tramo |
 
 Derecha e izquierda se cuentan **mirando aguas abajo**, igual que en la ANA.
+
+## Ejemplos
+
+Vistas generadas con esta herramienta (foto original a la izquierda, delimitación a la derecha):
+
+![Cayma este](ejemplos/cayma_este.jpg)
+
+| Zona | Tramos delimitados | Cauce (ha) | Eje confirmado por la foto |
+|---|---|---|---|
+| [Chullo](ejemplos/chullo.jpg) | 17 | 24,6 | 80 % |
+| [Cayma este](ejemplos/cayma_este.jpg) | 4 | 5,2 | 94 % |
+| [Alto Selva Alegre](ejemplos/alto_selva_alegre.jpg) | 1 | 5,1 | 75 % |
+| [Sachaca](ejemplos/sachaca.jpg) | 7 | 3,4 | 39 % |
+| [Socabaya](ejemplos/socabaya.jpg) | 8 | 3,0 | 54 % |
+| [Cerro Colorado (Libertad)](ejemplos/cerro_colorado_libertad.jpg) | 5 | 3,0 | 66 % |
+| [J. L. Bustamante y Rivero sur](ejemplos/jlbyr_sur.jpg) | 2 | 0,4 | 32 % |
+| [Hunter](ejemplos/hunter.jpg) | 0 | 0 | 0 % |
+| [Miraflores](ejemplos/miraflores_aqp.jpg) | 0 | 0 | 0 % |
+
+En Hunter y Miraflores la foto no confirma ningún tramo (en zona urbana el cauce suele estar
+canalizado o cubierto), así que solo queda la línea punteada. De estas zonas, solo la imagen
+de Chullo está en el repositorio (`data/imagery/chullo/`); las demás no se subieron.
 
 ## Cómo funciona
 
